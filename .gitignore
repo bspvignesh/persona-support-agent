@@ -1,0 +1,14 @@
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+chroma_db/
+
+.streamlit/
+
+.idea/
+.vscode/
+
+.DS_Store
